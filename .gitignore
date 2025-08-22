@@ -1,0 +1,12 @@
+# .gitignore
+
+# Dependencias de Node.js para ambos proyectos
+/backend/node_modules/
+/qr-check/node_modules/
+
+# Variables de entorno con claves secretas
+.env
+
+# Archivos de build y cache
+.vite/
+/qr-check/dist/
